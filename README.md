@@ -1,0 +1,1 @@
+Upload an Excel file with a `payload` column, generate QR codes as Word or ZIP.
